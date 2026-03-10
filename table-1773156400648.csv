@@ -1,0 +1,9 @@
+﻿Bestand,Beschrijving
+`index.js`,De API server met AI chatbot
+`package.json`,Node.js dependencies
+`package-lock.json`,Versie lock
+`Procfile`,Railway deployment config
+`railway.json`,Railway instellingen
+`.gitignore`,Git ignore rules
+`.env.example`,Voorbeeld environment variables
+`README.md`,Documentatie
